@@ -26,3 +26,8 @@ The strategy design pattern is ideal for this requirement of the project because
 ### Single Responsibility Principle:
 The Single Responsibility Principle states that a class should only have one reason to change, that is, one responsibility. In this project, adherence to SRP is demonstrated in each class, for example, the parser classes are only responsible for parsing input files, the QuestionItem class only handles question items and the gameplay class is only responsible for running rounds of the game. 
 
+### Open/Close Principle:
+The open/close principle says that software entities should be open for extension but closed for modification. In this system, this principle can be observed in the form of the parsing system. There is an interface that contains a parse() method, which is then implemented and defined by concrete parsing classes. To extend this functionality, for instance by means of adding another parsing method for a different file type, the existing code does not need to be changed but a new class that implements the parser interface can simply be added. 
+
+
+
