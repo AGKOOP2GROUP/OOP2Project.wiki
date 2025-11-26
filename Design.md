@@ -17,3 +17,12 @@ The strategy design pattern is ideal for this requirement of the project because
 * it allows the parsing algorithm to vary independently from the users.
 * it defines a family of algorithms (parser types), encapsulates each one and makes them interchangeable, thereby allowing adherence to the Dependency Inversion Principle. 
 * it allows adherence to the Open/Closed Principle as more strategies can be added without having to change the existing code. 
+
+### 2. Template
+
+### 3. Observer
+
+## SOLID Application
+### Single Responsibility Principle:
+The Single Responsibility Principle states that a class should only have one reason to change, that is, one responsibility. In this project, adherence to SRP is demonstrated in each class, for example, the parser classes are only responsible for parsing input files, the QuestionItem class only handles question items and the gameplay class is only responsible for running rounds of the game. 
+
