@@ -1,5 +1,3 @@
-# **COMP3607 - OBJECT ORIENTED PROGRAMMING 2 PROJECT**
-
 ## **PROJECT SCOPE:** 
 The scope of this project is to design, implement and test and document a multi-player, turn-based Jeopardy game application using Java. The application should run locally on one device while supporting 1-4 players in a game. The system must read questions, answer options, correct answers, categories and values from a resource file of type XML, JSON or CSV. It is also responsible for managing gameplay, including user interactions, scoring and producing a summary report and a process mining event log.
 
