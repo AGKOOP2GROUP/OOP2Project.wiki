@@ -15,5 +15,6 @@
 5. The report document along with a CSV file logging all activities during gameplay will be generated and store in the same folder as the project
 
 ## **Project Structure (Maven Build)**
+![Project structure_251127_042237_1](https://github.com/user-attachments/assets/46913eb9-f0dc-4e76-9ad2-54b8c7a09f55)
 
 
