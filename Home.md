@@ -3,6 +3,6 @@
 ## **GROUP 25**
 
 ### TEAM MEMBERS:
-* Adana Bryan - 816040793 (probadannie)
+* Adana Bryan - 816040793 (ProbDannie)
 * Kirwin Grant
 * Gabrielle Seepersad - 816039269 (gabrielleseepersad)
