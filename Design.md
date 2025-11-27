@@ -19,8 +19,43 @@ The strategy design pattern is ideal for this requirement of the project because
 * it allows adherence to the Open/Closed Principle as more strategies can be added without having to change the existing code. 
 
 ### 2. Template
+**Usage:**
+In this project, the template pattern was used to generate summary reports in the TXT, PDF AND DOCX formats. It was implemented as 
+*Abstract Superclass: ReportGenerator.java
+*Concrete Subclasses: TXTReportGenerator.java, PDFReportGenerator.java, DOCXReportGenerator.java
+
+The system uses the ReportGenerator abstract class to define the skeleton of the report generation process, including steps such as collecting data, formatting it, and saving it. Each concrete subclass implements the steps specific to its file format. The client calls the generateReport() method on the subclass without needing to know the internal implementation details.
+
+**Justification:**
+
+The template design pattern is ideal for this requirement of the project because:
+*it allows the algorithm skeleton to be defined in a superclass while enabling subclasses to implement specific steps, promoting code reuse.
+*it ensures consistency across different report formats while allowing variation in the output type.
+*it allows adherence to the Open/Closed Principle as new report formats can be added by creating new subclasses without modifying existing code.
+
+
 
 ### 3. Observer
+**Usage:**
+In this project, the observer pattern was used to log game events and updates during gameplay. It was implemented as:
+
+*Subject: Gameplay.java
+*Observer Interface: EventObserver.java
+*Concrete Observer: ProcessMiningLogger.java
+
+The Gameplay class notifies all registered observers whenever a game event occurs, such as starting the game, adding a player, selecting a category, answering a question, or ending the game. Each observer receives the GameEvent object and reacts accordingly, such as logging the event to a CSV file or displaying it on the console.
+
+
+
+
+**Justification:**
+The observer design pattern is ideal for this requirement of the project because:
+
+*It allows the game logic to remain decoupled from the logging mechanism, adhering to the Single Responsibility Principle.
+*multiple observers can be added or removed dynamically without changing the Gameplay class, promoting flexibility and extensibility.
+*it ensures that any change in the game state is automatically propagated to interested parties, keeping the system consistent and maintainable.
+
+
 
 ## SOLID Application
 ### Single Responsibility Principle:
