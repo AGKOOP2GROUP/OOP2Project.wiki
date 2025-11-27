@@ -33,6 +33,9 @@ The open/close principle says that software entities should be open for extensio
 The Liskov Substitution Principle states that objects of a superclass should be replaceable with objects of its subclasses without breaking the application. This means that objects of subclasses must behave in the same way as objects of their superclass. This is seen in the use of the strategy pattern to implement the file parsing logic. Any concrete parser will behave in the same way as the parser interface if their objects are substituted. This is because the concrete parsers simply define the behaviour that is contained in the interface as an abstract method.  
 
 ### Interface Segregation Principle:
-The Interface Segregation Principle says that      
+The Interface Segregation Principle says that clients should not be forced to depend upon interfaces that they do not use. This is demonstrated through the use of short interfaces that serve a specific purpose, for example, the ParserInterface. This interface contains a singular method that all of its concrete implementations must define in order to fulfil their purpose. No concrete implementation of this interface contains and empty or null method, that is, the interface is actually used. 
+
+### Dependency Inversion Principle:
+The Dependency Inversion Principle states that high level modules should not depend on low level modules, rather they should both depend on abstractions. Furthermore, it says that abstractions should not depend on details but details should depend on abstractions. In this project, the high level modules are App.java and Gameplay.java. Both of these classes do not depend on concrete implementations of any interface or abstract class. For instance, App.java deals with the ReportGenerator abstract class and the ParserContext to generate reports and parse input files rather than XMLParser, JSONParser, CSVParser, DOCXReportGenerator, PDFReportGenerator or TXTReportGenerator. 
 
 
