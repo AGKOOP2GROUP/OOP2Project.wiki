@@ -4,5 +4,6 @@
 
 ### TEAM MEMBERS:
 * Adana Bryan - 816040793 (ProbDannie)
-* Kirwin Grant
-* Gabrielle Seepersad - 816039269 (gabrielleseepersad)
+*Gabrielle Seepersad - 816039269 (gabrielleseepersad) 
+*Kirwin Grant
+ 
